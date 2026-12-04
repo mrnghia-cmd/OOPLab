@@ -1,0 +1,22 @@
+Câu hỏi (Phần 8 - Nạp chồng hàm khởi tạo – Constructor Overloading):
+Nếu bạn tạo một hàm khởi tạo (constructor) để tạo một DVD theo tiêu đề (title), sau đó tạo một hàm khởi tạo để tạo một DVD theo thể loại (category), Java có cho phép bạn thực hiện điều này không?
+Trả lời:
+Không, Java KHÔNG cho phép thực hiện điều này. Việc làm như vậy sẽ gây ra lỗi khi biên dịch (compile-time error):
+
+Duplicate method DigitalVideoDisc(String) in type DigitalVideoDisc
+Giải thích:
+Trong Java, việc nạp chồng phương thức (method overloading) và nạp chồng hàm khởi tạo (constructor overloading) được phân biệt nghiêm ngặt dựa trên chữ ký phương thức (method signature).
+
+Chữ ký phương thức bao gồm tên phương thức hoặc hàm khởi tạo, số lượng tham số, kiểu dữ liệu và thứ tự của các tham số — KHÔNG bao gồm tên của các tham số.
+
+Cả hai hàm khởi tạo:
+public DigitalVideoDisc(String title)
+
+public DigitalVideoDisc(String category)
+
+
+đều có cùng một chữ ký chính xác: DigitalVideoDisc(String).
+
+Khi gọi new DigitalVideoDisc("Action"), trình biên dịch Java không thể xác định liệu đối số kiểu String được dùng để khởi tạo trường title hay trường category.
+
+=> Vì vậy, Java không cho phép khai báo hai hàm khởi tạo có cùng chữ ký.
