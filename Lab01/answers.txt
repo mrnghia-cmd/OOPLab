@@ -1,0 +1,2 @@
+Khi người dùng nhấn "Cancel" (hoặc bấm nút đóng X), phương thức showConfirmDialog trả về giá trị hằng JOptionPane.CANCEL_OPTION (giá trị nguyên là 2). Vì toán tử ba ngôi trong chương trình chỉ kiểm tra option == JOptionPane.YES_OPTION (giá trị 0), điều kiện này sai nên hộp thoại vẫn hiển thị "You've chosen: No"
+Chỉ hiển thị 2 nút "Yes" và "No": Truyền thêm tham số JOptionPane.YES_NO_OPTION vào showConfirmDialog:
